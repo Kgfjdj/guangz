@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>广州市增城区一日游攻略</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', 'PingFang SC', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            padding: 40px 20px;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #667eea;
+        }
+
+        .card-header h2 {
+            color: #667eea;
+            font-size: 2em;
+            margin-left: 15px;
+        }
+
+        .icon {
+            font-size: 2.5em;
+        }
+
+        .scenic-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .scenic-item {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 25px;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .scenic-item:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .scenic-item h3 {
+            color: #764ba2;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+
+        .info-row {
+            display: flex;
+            margin-bottom: 10px;
+            align-items: flex-start;
+        }
+
+        .info-label {
+            font-weight: bold;
+            color: #555;
+            min-width: 100px;
+            flex-shrink: 0;
+        }
+
+        .info-value {
+            color: #333;
+            flex: 1;
+        }
+
+        .route-badge {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            margin: 5px 5px 5px 0;
+        }
+
+        .food-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .food-item {
+            background: #fff;
+            border: 2px solid #667eea;
+            padding: 20px;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .food-item:hover {
+            background: #667eea;
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        .food-item h4 {
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+
+        .food-item p {
+            margin: 5px 0;
+            font-size: 0.95em;
+        }
+
+        .rating {
+            color: #ffd700;
+            font-size: 1.2em;
+        }
+
+        .tips {
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            padding: 25px;
+            border-radius: 15px;
+            margin-top: 30px;
+        }
+
+        .tips h3 {
+            color: #d84315;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+
+        .tips ul {
+            list-style: none;
+        }
+
+        .tips li {
+            padding: 10px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+
+        .tips li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #d84315;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            padding: 30px;
+            margin-top: 40px;
+        }
+
+        .highlight {
+            background: linear-gradient(120deg, #84fab0 0%, #8fd3f4 100%);
+            padding: 2px 8px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            .scenic-grid, .food-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌟 广州市增城区一日游攻略 🌟</h1>
+            <p>探索增城魅力 | 美食美景一站式导览</p>
+        </header>
+
+        <!-- 景点介绍 -->
+        <div class="card">
+            <div class="card-header">
+                <span class="icon">🏞️</span>
+                <h2>精选景点推荐</h2>
+            </div>
+            <div class="scenic-grid">
+                <div class="scenic-item">
+                    <h3>📍 增城何仙姑景区</h3>
+                    <div class="info-row">
+                        <span class="info-label">景点类型:</span>
+                        <span class="info-value">AAA级风景名胜</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">地址:</span>
+                        <span class="info-value">小楼镇小楼墟</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">开放时间:</span>
+                        <span class="info-value">08:00-18:00</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">游客评分:</span>
+                        <span class="info-value rating">⭐⭐⭐⭐ 4.2分</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">特色:</span>
+                        <span class="info-value">何仙姑森林公园,感受历史人文气息</span>
+                    </div>
+                </div>
+
+                <div class="scenic-item">
+                    <h3>📍 广州钧明欢乐世界</h3>
+                    <div class="info-row">
+                        <span class="info-label">景点类型:</span>
+                        <span class="info-value">休闲娱乐游乐场</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">地址:</span>
+                        <span class="info-value">永宁街道创盈路3号</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">游客评分:</span>
+                        <span class="info-value rating">⭐⭐⭐⭐⭐ 4.4分</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">特色:</span>
+                        <span class="info-value">现代化游乐设施,适合家庭亲子游</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">推荐指数:</span>
+                        <span class="info-value"><span class="highlight">⭐⭐⭐⭐⭐ 强烈推荐</span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 交通路线 -->
+        <div class="card">
+            <div class="card-header">
+                <span class="icon">🚌</span>
+                <h2>公交出行方案</h2>
+            </div>
+
+            <div class="scenic-grid">
+                <div class="scenic-item">
+                    <h3>🚏 前往何仙姑景区</h3>
+                    <div class="info-row">
+                        <span class="info-label">起点:</span>
+                        <span class="info-value">沙村站</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">总距离:</span>
+                        <span class="info-value">约 51.3 公里</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">预计用时:</span>
+                        <span class="info-value highlight">约 2小时46分钟</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">换乘次数:</span>
+                        <span class="info-value">3次</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">步行距离:</span>
+                        <span class="info-value">约 1709米</span>
+                    </div>
+                    <div style="margin-top: 15px;">
+                        <strong>详细路线:</strong><br>
+                        <span class="route-badge">571B路</span>
+                        <span class="route-badge">增城9路快线</span>
+                        <span class="route-badge">增城15路</span>
+                    </div>
+                </div>
+
+                <div class="scenic-item">
+                    <h3>🚏 前往钧明欢乐世界</h3>
+                    <div class="info-row">
+                        <span class="info-label">起点:</span>
+                        <span class="info-value">沙村站</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">总距离:</span>
+                        <span class="info-value">约 10.4 公里</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">预计用时:</span>
+                        <span class="info-value highlight">约 1小时29分钟</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">换乘次数:</span>
+                        <span class="info-value">1次</span>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-label">步行距离:</span>
+                        <span class="info-value">约 688米</span>
+                    </div>
+                    <div style="margin-top: 15px;">
+                        <strong>详细路线:</strong><br>
+                        <span class="route-badge">214路/571B路</span>
+                        <span class="route-badge">增城32路内环</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 美食推荐 -->
+        <div class="card">
+            <div class="card-header">
+                <span class="icon">🍜</span>
+                <h2>周边美食推荐</h2>
+            </div>
+
+            <h3 style="color: #764ba2; margin: 20px 0 15px 0;">🍴 何仙姑景区周边美食</h3>
+            <div class="food-grid">
+                <div class="food-item">
+                    <h4>🦐 百鲜过海河鲜</h4>
+                    <p>📍 小楼大道南44号</p>
+                    <p class="rating">⭐⭐⭐⭐</p>
+                    <p style="margin-top: 10px; font-size: 0.9em; color: #666;">特色河鲜美味,新鲜食材</p>
+                </div>
+                <div class="food-item">
+                    <h4>🍽️ 开心大排档</h4>
+                    <p>📍 小楼镇小楼大道南46号</p>
+                    <p class="rating">⭐⭐⭐⭐</p>
+                    <p style="margin-top: 10px; font-size: 0.9em; color: #666;">地道风味,价格实惠</p>
+                </div>
+                <div class="food-item">
+                    <h4>🥘 好味居</h4>
+                    <p>📍 小楼大道南23号</p>
+                    <p class="rating">⭐⭐⭐⭐</p>
+                    <p style="margin-top: 10px; font-size: 0.9em; color: #666;">传统粤菜,口味正宗</p>
+                </div>
+            </div>
+
+            <h3 style="color: #764ba2; margin: 30px 0 15px 0;">🍴 钧明欢乐世界周边美食</h3>
+            <div class="food-grid">
+                <div class="food-item">
+                    <h4>🐟 江渔儿酸菜鱼餐馆</h4>
+                    <p>📍 创盈路1号B区1237-1239号</p>
+                    <p class="rating">⭐⭐⭐⭐⭐</p>
+                    <p style="margin-top: 10px; font-size: 0.9em; color: #666;">特色酸菜鱼,味道一流</p>
+                </div>
+                <div class="food-item">
+                    <h4>🍰 港华冰室</h4>
+                    <p>📍 钧明欢乐世界1层C120-123铺</p>
+                    <p class="rating">⭐⭐⭐⭐⭐</p>
+                    <p style="margin-top: 10px; font-size: 0.9em; color: #666;">港式茶餐厅,甜品美味</p>
+                </div>
+                <div class="food-item">
+                    <h4>🍱 锦鲤赏点无国界融合菜</h4>
+                    <p>📍 尚PLUS酒店3层</p>
+                    <p class="rating">⭐⭐⭐⭐⭐</p>
+                    <p style="margin-top: 10px; font-size: 0.9em; color: #666;">创意融合菜,环境优雅</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 温馨提示 -->
+        <div class="card">
+            <div class="tips">
+                <h3>💡 出行温馨提示</h3>
+                <ul>
+                    <li><strong>推荐行程:</strong> 优先选择钧明欢乐世界（距离近,用时短,评分高）</li>
+                    <li><strong>最佳时间:</strong> 建议早上8:30-9:00出发,避开高峰期</li>
+                    <li><strong>交通准备:</strong> 提前准备好交通卡或零钱,注意公交运营时间</li>
+                    <li><strong>餐饮建议:</strong> 景区周边美食丰富,可提前预订或避开用餐高峰</li>
+                    <li><strong>游玩建议:</strong> 两个景点可选择一天游玩一个,充分体验</li>
+                    <li><strong>天气关注:</strong> 出行前查看天气预报,做好防晒或防雨准备</li>
+                    <li><strong>随身物品:</strong> 携带充电宝、防晒用品、常用药品</li>
+                    <li><strong>安全第一:</strong> 注意人身和财物安全,保管好贵重物品</li>
+                </ul>
+            </div>
+        </div>
+
+        <footer>
+            <p>🎉 祝您在增城区玩得开心,吃得满意! 🎉</p>
+            <p style="margin-top: 10px; opacity: 0.8;">数据来源: 高德地图API | 生成时间: 2025年10月24日</p>
+        </footer>
+    </div>
+</body>
+</html>
